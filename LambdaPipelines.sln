@@ -5,9 +5,9 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.Triggers", "src\LambdaPipelines.Triggers\LambdaPipelines.Triggers.csproj", "{5F8896C9-3336-4448-8778-6529C87BBB66}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.Lib", "src\LambdaPipelines.Lib\LambdaPipelines.Lib.csproj", "{5F8896C9-3336-4448-8778-6529C87BBB66}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.Triggers.Tests", "src\LambdaPipelines.Triggers.Tests\LambdaPipelines.Triggers.Tests.csproj", "{AF2936BB-EEB3-460D-8D28-74A7F011CEDF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.Lib.Tests", "src\LambdaPipelines.Lib.Tests\LambdaPipelines.Lib.Tests.csproj", "{AF2936BB-EEB3-460D-8D28-74A7F011CEDF}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.ExampleConsoleApp", "src\LambdaPipelines.ExampleConsoleApp\LambdaPipelines.ExampleConsoleApp.csproj", "{81117524-D92B-42C8-B01D-745BA11B84DF}"
 EndProject

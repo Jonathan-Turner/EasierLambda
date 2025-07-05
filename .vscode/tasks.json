@@ -27,7 +27,7 @@
             "type": "process",
             "args": [
                 "build",
-                "${workspaceFolder}/src/LambdaPipelines.Triggers.Tests/LambdaPipelines.Triggers.Tests.csproj"
+                "${workspaceFolder}/src/LambdaPipelines.Lib.Tests/LambdaPipelines.Lib.Tests.csproj"
             ],
             "problemMatcher": "$msCompile"
         }

@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\LambdaPipelines.Triggers\LambdaPipelines.Triggers.csproj" />
+    <ProjectReference Include="..\LambdaPipelines.Lib\LambdaPipelines.Lib.csproj" />
   </ItemGroup>
 
   <ItemGroup>

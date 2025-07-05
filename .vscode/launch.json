@@ -26,9 +26,9 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build Tests",
-            "program": "${workspaceFolder}/src/LambdaPipelines.Triggers.Tests/bin/Debug/net9.0/LambdaPipelines.Triggers.Tests.dll",
+            "program": "${workspaceFolder}/src/LambdaPipelines.Lib.Tests/bin/Debug/net9.0/LambdaPipelines.Lib.Tests.dll",
             "args": [],
-            "cwd": "${workspaceFolder}/src/LambdaPipelines.Triggers.Tests",
+            "cwd": "${workspaceFolder}/src/LambdaPipelines.Lib.Tests",
             "stopAtEntry": false
         }
     ]

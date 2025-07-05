@@ -1,4 +1,4 @@
-﻿namespace LambdaPipelines.Triggers.Tests;
+﻿namespace LambdaPipelines.Lib.Tests;
 
 public class UnitTest1
 {
