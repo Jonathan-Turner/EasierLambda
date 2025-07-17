@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Example Console App",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Example Console App",
+            "program": "${workspaceFolder}/src/EasierLambda.ExampleConsoleApp/bin/Debug/net8.0/EasierLambda.ExampleConsoleApp.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/EasierLambda.ExampleConsoleApp",
+            "stopAtEntry": false
+        },
+        {
+            "name": "Debug Tests",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Tests",
+            "program": "${workspaceFolder}/src/EasierLambda.Lib.Tests/bin/Debug/net9.0/EasierLambda.Lib.Tests.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/EasierLambda.Lib.Tests",
+            "stopAtEntry": false
+        }
+    ]
+}
