@@ -4,15 +4,17 @@
     "Entries": [
       {
         "LambdaType": "HelloWorldLambda",
-        "Payload": "{}"
+        "Payload": {}
       },
       {
         "LambdaType": "GoodbyeWorldLambda",
-        "Payload": "{}"
+        "Payload": {}
       },
       {
         "LambdaType": "CustomMessageLambda",
-        "Payload": "{\"Message\": \"Hello from CustomMessageLambda!\"}"
+        "Payload": {
+          "Message": "Hello from CustomMessageLambda!"
+        }
       }
     ]
   }

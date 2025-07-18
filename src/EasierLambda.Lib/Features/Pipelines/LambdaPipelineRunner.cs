@@ -18,7 +18,8 @@ public static class LambdaPipelineRunner
         {
             var lambdaTypeName = entry.LambdaType;
             var lambda = GetLambdaInstance(lambdaTypeName);
-            await InvokeSimulation(lambda, lambdaTypeName, entry.Payload);
+            var payloadString = entry.Payload.GetRawText();
+            await InvokeSimulation(lambda, lambdaTypeName, payloadString);
         }
     }
 

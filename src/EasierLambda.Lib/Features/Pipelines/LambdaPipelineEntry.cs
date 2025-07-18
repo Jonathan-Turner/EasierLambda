@@ -4,5 +4,5 @@ public class LambdaPipelineEntry
 {
     public required string LambdaType { get; set; }
 
-    public required string Payload { get; set; }
+    public required JsonElement Payload { get; set; }
 }
