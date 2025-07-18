@@ -2,7 +2,7 @@
 
 public class UnitTest1
 {
-    [Test]
+    [Fact]
     public void Test1()
     {
         true.ShouldBeTrue();
