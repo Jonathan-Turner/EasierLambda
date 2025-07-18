@@ -16,4 +16,11 @@
     <Using Include="System.Collections.Generic" />
     <Using Include="System.Text.Json" />
   </ItemGroup>
+
+  <ItemGroup>
+    <None Include=".lambda-pipeline.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
