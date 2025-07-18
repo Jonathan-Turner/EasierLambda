@@ -1,8 +1,8 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using EasierLambda.Lib.Features.Pipelines;
 using EasierLambda.ExampleConsoleApp.Salutations;
+using EasierLambda.Lib.Features.Startup;
 
 namespace EasierLambda.ExampleConsoleApp.Startup;
 

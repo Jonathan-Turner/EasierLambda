@@ -1,4 +1,4 @@
-namespace EasierLambda.Lib.Features.Pipelines;
+namespace EasierLambda.Lib.Features.Startup;
 
 [AttributeUsage(AttributeTargets.Property)]
 public class InjectAttribute : Attribute { }
