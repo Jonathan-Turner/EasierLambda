@@ -7,6 +7,14 @@ namespace EasierLambda.Lib.Features.Lambdas;
 public abstract class LambdaBase<TPayload> : ILambda
     where TPayload : LambdaPayloadBase
 {
+    protected static readonly JsonSerializerOptions JsonOptions = new()
+    {
+        PropertyNameCaseInsensitive = true
+    };
+
+    protected string XrayTraceId = Environment.GetEnvironmentVariable("_X_AMZN_TRACE_ID")
+        ?? Guid.NewGuid().ToString();
+
     [Inject]
     public required ILogger Logger { get; set; }
 

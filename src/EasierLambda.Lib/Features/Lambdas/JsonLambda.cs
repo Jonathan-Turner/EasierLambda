@@ -6,25 +6,25 @@ namespace EasierLambda.Lib.Features.Lambdas;
 public abstract class JsonLambda<TPayload> : LambdaBase<TPayload>
     where TPayload : LambdaPayloadBase
 {
-    protected static readonly JsonSerializerOptions JsonOptions = new()
-    {
-        PropertyNameCaseInsensitive = true
-    };
-
     public override LambdaType LambdaType => LambdaType.Json;
 
     // Lambda Function entry point
     public async Task HandleJsonLambdaEventAsync(JsonElement lambdaEvent)
     {
-        var serializedPayload = JsonSerializer.Serialize(lambdaEvent, JsonOptions);
-        Logger.LogDebug("Handling {LambdaType} event with payload {Payload}", LambdaType, serializedPayload);
+        using (Logger.BeginScope(new Dictionary<string, object> { ["TraceId"] = XrayTraceId }))
+        {
+            Logger.LogInformation("Starting Json Lambda function: {LambdaType} for xrayTraceId: {XrayTraceId}", LambdaType, XrayTraceId);
 
-        var payload = GetEventPayload(lambdaEvent);
-        payload.Validate();
+            var serializedPayload = JsonSerializer.Serialize(lambdaEvent, JsonOptions);
+            Logger.LogDebug("Handling {LambdaType} event with payload {Payload} for xrayTraceId: {XrayTraceId}", LambdaType, serializedPayload, XrayTraceId);
 
-        await ProcessMessageAsync(payload);
+            var payload = GetEventPayload(lambdaEvent);
+            payload.Validate();
 
-        Logger.LogDebug("Lambda processed successfully");
+            await ProcessMessageAsync(payload);
+
+            Logger.LogDebug("Lambda processed successfully for xrayTraceId: {XrayTraceId}", XrayTraceId);
+        }
     }
 
     public TPayload GetEventPayload(JsonElement lambdaEvent)
