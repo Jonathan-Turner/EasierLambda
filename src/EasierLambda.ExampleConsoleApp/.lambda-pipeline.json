@@ -1,0 +1,21 @@
+[
+  {
+    "Name": "Salutations",
+    "Entries": [
+      {
+        "LambdaType": "HelloWorldLambda",
+        "Payload": {}
+      },
+      {
+        "LambdaType": "GoodbyeWorldLambda",
+        "Payload": {}
+      },
+      {
+        "LambdaType": "CustomMessageLambda",
+        "Payload": {
+          "Message": "Hello from CustomMessageLambda!"
+        }
+      }
+    ]
+  }
+]
