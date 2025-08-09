@@ -11,4 +11,6 @@ public interface IS3Service
     Task ArchiveFileAsync(string bucketName, string objectKey, string archiveDirectory);
 
     Task<byte[]> GetFileBytesAsync(string bucketName, string objectKey);
+
+    Task DeleteFileAsync(string bucketName, string objectKey);
 }

@@ -74,4 +74,15 @@ public class S3Service(IAmazonS3 _s3Client) : IS3Service
 
         return ms.ToArray();
     }
+
+    public async Task DeleteFileAsync(string bucketName, string objectKey)
+    {
+        var response = await _s3Client.DeleteObjectAsync(bucketName, objectKey);
+
+        if (response.HttpStatusCode != System.Net.HttpStatusCode.NoContent &&
+            response.HttpStatusCode != System.Net.HttpStatusCode.OK)
+        {
+            throw new InvalidOperationException($"Failed to delete file from S3. Bucket: {bucketName}, Key: {objectKey}");
+        }
+    }
 }

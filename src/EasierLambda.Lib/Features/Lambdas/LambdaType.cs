@@ -5,4 +5,6 @@ public enum LambdaType
     Json,
     SQS,
     ApiGateway,
+    SQSFromApiGateway,
+    SQSFromS3,
 }
