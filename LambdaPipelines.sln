@@ -11,8 +11,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.Lib.Tests",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.ExampleConsoleApp", "src\LambdaPipelines.ExampleConsoleApp\LambdaPipelines.ExampleConsoleApp.csproj", "{81117524-D92B-42C8-B01D-745BA11B84DF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaPipelines.Gui", "src\LambdaPipelines.Gui\LambdaPipelines.Gui.csproj", "{2C880E7E-1497-4510-8E1D-767E5249B8F0}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -59,18 +57,6 @@ Global
 		{81117524-D92B-42C8-B01D-745BA11B84DF}.Release|x64.Build.0 = Release|Any CPU
 		{81117524-D92B-42C8-B01D-745BA11B84DF}.Release|x86.ActiveCfg = Release|Any CPU
 		{81117524-D92B-42C8-B01D-745BA11B84DF}.Release|x86.Build.0 = Release|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Debug|x64.Build.0 = Debug|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Debug|x86.Build.0 = Debug|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Release|Any CPU.Build.0 = Release|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Release|x64.ActiveCfg = Release|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Release|x64.Build.0 = Release|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Release|x86.ActiveCfg = Release|Any CPU
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -79,6 +65,5 @@ Global
 		{5F8896C9-3336-4448-8778-6529C87BBB66} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{AF2936BB-EEB3-460D-8D28-74A7F011CEDF} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{81117524-D92B-42C8-B01D-745BA11B84DF} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
-		{2C880E7E-1497-4510-8E1D-767E5249B8F0} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 	EndGlobalSection
 EndGlobal
